@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-26T08:31:34+00:00",
+  "updated": "2026-11-30T08:37:29+00:00",
   "posts": [
+    {
+      "title": "Informed giving",
+      "link": "https://www.ourlongwalk.com/p/how-to-give-better",
+      "description": "Why Our Long Walk is joining Giving Tuesday tomorrow",
+      "date": "2026-11-30",
+      "image": "https://substackcdn.com/image/fetch/$s_!caJH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc90cfaf-88dc-41cb-a98a-ec0d500c4bad_1456x816.png"
+    },
     {
       "title": "How to find a wife",
       "link": "https://www.ourlongwalk.com/p/how-to-find-a-wife",
@@ -35,13 +42,6 @@
       "description": "It’s all Claude, Codex and Antigravity now",
       "date": "2026-11-12",
       "image": "https://substackcdn.com/image/fetch/$s_!yfTM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb374cffc-9848-4902-b6b0-f52d04c47024_1456x816.png"
-    },
-    {
-      "title": "King of your own dunghill",
-      "link": "https://www.ourlongwalk.com/p/king-of-your-own-dunghill",
-      "description": "Technology creates more small groups where we can stand out – until artificial intelligence changes what is scarce.",
-      "date": "2026-11-09",
-      "image": "https://substackcdn.com/image/fetch/$s_!g5bo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c30c3be-0e16-489a-af9a-b241292cbde1_1456x816.png"
     }
   ]
 }
