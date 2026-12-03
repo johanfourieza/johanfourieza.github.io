@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30T08:37:29+00:00",
+  "updated": "2026-12-03T07:42:03+00:00",
   "posts": [
+    {
+      "title": "Room in space",
+      "link": "https://www.ourlongwalk.com/p/room-in-space",
+      "description": "As South Africa rewrites its space law in a fast-growing industry, the economics of space shows what the new rules must get right",
+      "date": "2026-12-03",
+      "image": "https://substackcdn.com/image/fetch/$s_!jVCS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3b757d2-c525-4864-b9fb-23b5f71e3dff_1456x816.png"
+    },
     {
       "title": "Informed giving",
       "link": "https://www.ourlongwalk.com/p/how-to-give-better",
@@ -35,13 +42,6 @@
       "description": "As artificial intelligence makes papers and proposals cheap to write, we should stop spending academics' time on status ratings and build well-funded research centres around our…",
       "date": "2026-11-16",
       "image": "https://substackcdn.com/image/fetch/$s_!llKo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff092c9b6-c0bb-411c-bf4f-32df4b3e1b76_1456x816.png"
-    },
-    {
-      "title": "How I use AI (third edition)",
-      "link": "https://www.ourlongwalk.com/p/how-i-use-ai-november-2026-edition",
-      "description": "It’s all Claude, Codex and Antigravity now",
-      "date": "2026-11-12",
-      "image": "https://substackcdn.com/image/fetch/$s_!yfTM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb374cffc-9848-4902-b6b0-f52d04c47024_1456x816.png"
     }
   ]
 }
