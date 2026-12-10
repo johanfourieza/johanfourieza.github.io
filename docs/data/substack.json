@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T08:28:29+00:00",
+  "updated": "2026-12-10T22:59:31+00:00",
   "posts": [
+    {
+      "title": "Mbalulanomics",
+      "link": "https://www.ourlongwalk.com/p/mbululanomics",
+      "description": "I don’t often write about politics – skoenmaker, hou jou by jou lees – but when it is likely to influence our economic prospects, it is worth venturing into the morass",
+      "date": "2026-12-10",
+      "image": "https://substackcdn.com/image/fetch/$s_!tNSD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9196a9ed-7d6d-4e55-93d3-94e24f53b805_1456x816.png"
+    },
     {
       "title": "A less dismal science",
       "link": "https://www.ourlongwalk.com/p/a-less-dismal-science",
@@ -35,13 +42,6 @@
       "description": "How farm machines raised the return to schooling, from twentieth-century America to South Africa today",
       "date": "2026-11-23",
       "image": "https://substackcdn.com/image/fetch/$s_!tMnS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25901222-7486-475f-a942-4ea184dc2af0_1456x816.png"
-    },
-    {
-      "title": "Reading about robots",
-      "link": "https://www.ourlongwalk.com/p/reading-about-robots",
-      "description": "Nine books on AI I’d recommend",
-      "date": "2026-11-19",
-      "image": "https://substackcdn.com/image/fetch/$s_!CEFn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1e7244b-b9f4-4388-9113-a07511b77563_1456x816.png"
     }
   ]
 }
