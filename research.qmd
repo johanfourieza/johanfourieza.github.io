@@ -16,7 +16,9 @@ AUTHORING RULES (for future updates):
 - Downloadable working papers live in files/wp/ (Quarto copies them to
   docs/files/wp/ on render). They are staged by Johan in
   0Claude0\1Research\WorkingPapers as {Initials}_{TitleWords}[_sup]_v{N}.pdf,
-  and only papers at Submitted, R&R or Accepted get one. Every paper is two
+  and only papers at Submitted, R&R or Accepted get one (Drafts are listed
+  without a working paper unless Johan asks for one, as for AI and
+  Entry-Level Knowledge Work). Every paper is two
   files: the .pdf for people and a .md twin of the same stem for AI assistants
   and crawlers. Both are published and both are linked, the named link to the
   PDF and a bare (md) straight after it. Keep the version marker in the
@@ -25,6 +27,9 @@ AUTHORING RULES (for future updates):
   A _sup file is the supplement; omit that half of the pair when absent.
   Where a row could carry either a local PDF or an external link (SUN
   wpapers, arXiv, QUCEH), show whichever is the more recent version.
+- Replication packages (github.com/johanfourieza/research/tree/main/2026/...)
+  are linked only for papers at Submitted or later, never for Drafts.
+  Accepted papers already online carry " · [Published version](doi)".
 - No em-dashes anywhere on this page; use commas or en dashes.
 - Pills: [Draft]{.pill .pill-draft} [Submitted]{.pill .pill-submitted}
   [R&R]{.pill .pill-rr} [Accepted]{.pill .pill-accepted}
@@ -45,7 +50,7 @@ AUTHORING RULES (for future updates):
 -->
 
 ::: {.pipeline-glance}
-**23 papers in the pipeline:** [11 submitted]{.pill .pill-submitted} [8 R&R]{.pill .pill-rr} [4 accepted]{.pill .pill-accepted}
+**31 papers in the pipeline:** [6 drafts]{.pill .pill-draft} [10 submitted]{.pill .pill-submitted} [8 R&R]{.pill .pill-rr} [7 accepted]{.pill .pill-accepted}
 :::
 
 Each working paper is also available as a Markdown file, which is easier for AI assistants and other automated readers to process than a PDF.
@@ -62,7 +67,7 @@ Each working paper is also available as a Markdown file, which is easier for AI 
 How slavery shaped the Cape economy, and what freedom, when it came, was worth.
 
 ::: {.papers}
--   [Accepted]{.pill .pill-accepted} **Selection into the Great Trek** [with Calumet Links]{.with} · *European Review of Economic History* · [Working paper](files/wp/JF_CL_SelectionIntoThe_v5.pdf) [(md)](files/wp/JF_CL_SelectionIntoThe_v5.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/voortrekker)
+-   [Accepted]{.pill .pill-accepted} **Selection into the Great Trek** [with Calumet Links]{.with} · *European Review of Economic History* · [Working paper](files/wp/JF_CL_SelectionIntoThe_v6.pdf) [(md)](files/wp/JF_CL_SelectionIntoThe_v6.md) \| [Supplementary file](files/wp/JF_CL_SelectionIntoThe_sup_v6.pdf) [(md)](files/wp/JF_CL_SelectionIntoThe_sup_v6.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/voortrekker)
 :::
 
 <details class="pubs">
@@ -86,11 +91,13 @@ How slavery shaped the Cape economy, and what freedom, when it came, was worth.
 Tax censuses, auction rolls and probate inventories reveal who prospered in the colonial Cape, and how.
 
 ::: {.papers}
--   [R&R]{.pill .pill-rr} **"The Property Boom!": Political Directors, Private Bills and Estate Development in the Cape Colony, 1897–1903** [with Munashe Chideya]{.with} · *Enterprise & Society* · [Working paper](https://www.ekon.sun.ac.za/wpapers/2026/wp022026)
--   [R&R]{.pill .pill-rr} **Biplots and Classification: Measuring Household Economic Systems at the Cape Colony** [with Sugnet Lubbe, Johané Nienkemper-Swanepoel and Dieter von Fintel]{.with} · *Historical Methods* · [Working paper](files/wp/JF_EtAl_BiplotsForHistorical_v1.pdf) [(md)](files/wp/JF_EtAl_BiplotsForHistorical_v1.md)
--   [Submitted]{.pill .pill-submitted} **The Household in a Coercive Society: Evidence from South Africa's Cape Colony** · [Working paper](files/wp/JF_TheHouseholdIn_v1.pdf) [(md)](files/wp/JF_TheHouseholdIn_v1.md)
--   [Submitted]{.pill .pill-submitted} **The Poor Fund as Lender: Church Credit and Agricultural Production in the Cape Colony, 1686–1829** [with Jacques Theron]{.with} · [Working paper](files/wp/JF_JT_ThePoorFund_v1.pdf) [(md)](files/wp/JF_JT_ThePoorFund_v1.md)
--   [Submitted]{.pill .pill-submitted} **Protest from Above: Elite Decoupling and Public Petitioning in the VOC Cape Colony** [with Jonathan Schoots]{.with} · [Working paper](files/wp/JS_JF_ProtestFromAbove_v2.pdf) [(md)](files/wp/JS_JF_ProtestFromAbove_v2.md) \| [Supplementary file](files/wp/JS_JF_ProtestFromAbove_sup_v2.pdf) [(md)](files/wp/JS_JF_ProtestFromAbove_sup_v2.md)
+-   [Accepted]{.pill .pill-accepted} **Biplots for Historical Household Data: Evidence from Cape Tax Records** [with Sugnet Lubbe, Johané Nienkemper-Swanepoel and Dieter von Fintel]{.with} · *Historical Methods* · [Working paper](files/wp/JF_EtAl_BiplotsForHistorical_v2.pdf) [(md)](files/wp/JF_EtAl_BiplotsForHistorical_v2.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/biplots)
+-   [R&R]{.pill .pill-rr} **Lending without Foreclosure: The Cape Town Poor Fund, 1686–1825** [with Jacques Theron]{.with} · *Financial History Review* · [Working paper](files/wp/JF_JT_LendingWithoutForeclosure_v1.pdf) [(md)](files/wp/JF_JT_LendingWithoutForeclosure_v1.md) \| [Supplementary file](files/wp/JF_JT_LendingWithoutForeclosure_sup_v1.pdf) [(md)](files/wp/JF_JT_LendingWithoutForeclosure_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/poorfund)
+-   [R&R]{.pill .pill-rr} **"The Property Boom!": Political Directors, Private Bills and Estate Development in the Cape Colony, 1897–1903** [with Munashe Chideya]{.with} · *Enterprise & Society* · [Working paper](files/wp/MC_JF_ThePropertyBoom_v1.pdf) [(md)](files/wp/MC_JF_ThePropertyBoom_v1.md)
+-   [Submitted]{.pill .pill-submitted} **Slaveholding without a Master? Widows and the Cape Household, 1692–1829** · [Working paper](files/wp/JF_SlaveholdingWithoutA_v1.pdf) [(md)](files/wp/JF_SlaveholdingWithoutA_v1.md)
+-   [Submitted]{.pill .pill-submitted} **Inflation in the Long Eighteenth-Century Cape Colony** · [Working paper](files/wp/JF_InflationInThe_v1.pdf) [(md)](files/wp/JF_InflationInThe_v1.md) \| [Supplementary file](files/wp/JF_InflationInThe_sup_v1.pdf) [(md)](files/wp/JF_InflationInThe_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/capecolonyprices)
+-   [Submitted]{.pill .pill-submitted} **Protest from Above: Elite Decoupling and Public Petitioning in the VOC Cape Colony** [with Jonathan Schoots]{.with} · [Working paper](files/wp/JS_JF_ProtestFromAbove_v3.pdf) [(md)](files/wp/JS_JF_ProtestFromAbove_v3.md) \| [Supplementary file](files/wp/JS_JF_ProtestFromAbove_sup_v3.pdf) [(md)](files/wp/JS_JF_ProtestFromAbove_sup_v3.md)
+-   [Draft]{.pill .pill-draft} **Selection Bias in Probate Inventories** [with Anne McCants and Leoné Walters]{.with}
 :::
 
 <details class="pubs">
@@ -125,7 +132,10 @@ Tax censuses, auction rolls and probate inventories reveal who prospered in the 
 The economics of segregation and apartheid: who paid, who benefited, and what persisted.
 
 ::: {.papers}
--   [Submitted]{.pill .pill-submitted} **Unequal Terms: Ethnic Discrimination in Contract Allocation** [with Kris Inwood and Martine Mariotti]{.with}
+-   [Draft]{.pill .pill-draft} **From Commando to Constable: Fixed Pay and Unequal Terms after the South African War** [with Kris Inwood and Martine Mariotti]{.with}
+-   [Draft]{.pill .pill-draft} **Two Career Ladders: Rotation, the Establishment, and African Intermediaries in the Cape Civil Service, 1885–1905** [with Munashe Chideya]{.with}
+-   [Draft]{.pill .pill-draft} **Permission without Authority: The Erosion of South Africa's Colour Bar under Apartheid** [with Timothy Ngalande]{.with}
+-   [Draft]{.pill .pill-draft} **When Do Colonial Institutions Persist? Evidence from Two School Systems in South Africa** [with Sarah Ferber and Gabriel Brown]{.with}
 :::
 
 <details class="pubs">
@@ -148,9 +158,9 @@ The economics of segregation and apartheid: who paid, who benefited, and what pe
 Epidemics and their economic afterlives, from the 1713 smallpox at the Cape to the 1918 influenza.
 
 ::: {.papers}
--   [R&R]{.pill .pill-rr} **A Disease Never Seen Here: Measuring the Severity of the 1713 Smallpox Epidemic at the Cape** · *The History of the Family* · [Working paper](files/wp/JF_ADiseaseNever_v1.pdf) [(md)](files/wp/JF_ADiseaseNever_v1.md) \| [Supplementary file](files/wp/JF_ADiseaseNever_sup_v1.pdf) [(md)](files/wp/JF_ADiseaseNever_sup_v1.md)
--   [Submitted]{.pill .pill-submitted} **The Unequal Visibility of Epidemic Death: Smallpox at the Cape, 1713** · [Working paper](files/wp/JF_TheUnequalVisibility_v1.pdf) [(md)](files/wp/JF_TheUnequalVisibility_v1.md) \| [Supplementary file](files/wp/JF_TheUnequalVisibility_sup_v1.pdf) [(md)](files/wp/JF_TheUnequalVisibility_sup_v1.md)
--   [Submitted]{.pill .pill-submitted} **Selective Sanitation and Racial Health Inequality** [with Kelsey Lemon and Jan-Hendrik Pretorius]{.with} · [Working paper](files/wp/JF_EtAl_SelectiveSanitationAnd_v2.pdf) [(md)](files/wp/JF_EtAl_SelectiveSanitationAnd_v2.md)
+-   [R&R]{.pill .pill-rr} **A Disease Never Seen Here: Measuring the Severity of the 1713 Smallpox Epidemic at the Cape** · *The History of the Family* · [Working paper](files/wp/JF_ADiseaseNever_v2.pdf) [(md)](files/wp/JF_ADiseaseNever_v2.md) \| [Supplementary file](files/wp/JF_ADiseaseNever_sup_v2.pdf) [(md)](files/wp/JF_ADiseaseNever_sup_v2.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/1713smallpox)
+-   [R&R]{.pill .pill-rr} **Selective Sanitation and Racial Health Inequality** [with Kelsey Lemon and Jan-Hendrik Pretorius]{.with} · *Economics & Human Biology* · [Working paper](files/wp/JF_EtAl_SelectiveSanitationAnd_v2.pdf) [(md)](files/wp/JF_EtAl_SelectiveSanitationAnd_v2.md)
+-   [Submitted]{.pill .pill-submitted} **The Unequal Visibility of Epidemic Death: Smallpox at the Cape, 1713** · [Working paper](files/wp/JF_TheUnequalVisibility_v2.pdf) [(md)](files/wp/JF_TheUnequalVisibility_v2.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/unequal_visibility)
 :::
 
 <details class="pubs">
@@ -176,10 +186,9 @@ Epidemics and their economic afterlives, from the 1713 smallpox at the Cape to t
 Cricket, mega-events and destination brands: what sport and travel reveal about how markets work.
 
 ::: {.papers}
--   [Accepted]{.pill .pill-accepted} **Invisible Handedness: The Myth of Left–Right Batting Partnerships** [with Krige Siebrits]{.with} · *Journal of Sports Economics* · featured in [Nature](https://www.nature.com/articles/d44148-026-00177-x)
--   [R&R]{.pill .pill-rr} **Revealed Comparative Advantage in Team Sport: Classifying Cricket's All-Rounders with the Balassa Index** · *Journal of Sports Analytics*
--   [Submitted]{.pill .pill-submitted} **Faster, Higher, Stronger? Political Selection and the Olympic Host Contract**
--   [Submitted]{.pill .pill-submitted} **Do Cricket Captains Maximise Winning? Evidence from 125 Years of the Follow-On Rule** · [Working paper](files/wp/JF_TheDeclineOf_v1.pdf) [(md)](files/wp/JF_TheDeclineOf_v1.md) \| [Supplementary file](files/wp/JF_TheDeclineOf_sup_v1.pdf) [(md)](files/wp/JF_TheDeclineOf_sup_v1.md)
+-   [Accepted]{.pill .pill-accepted} **Invisible Handedness: The Myth of Left–Right Batting Partnerships** [with Krige Siebrits]{.with} · *Journal of Sports Economics* · [Working paper](files/wp/JF_KS_InvisibleHandednessThe_v1.pdf) [(md)](files/wp/JF_KS_InvisibleHandednessThe_v1.md) \| [Supplementary file](files/wp/JF_KS_InvisibleHandednessThe_sup_v1.pdf) [(md)](files/wp/JF_KS_InvisibleHandednessThe_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/handedness) · [Published version](https://doi.org/10.1177/15270025261509545) · featured in [Nature](https://www.nature.com/articles/d44148-026-00177-x)
+-   [R&R]{.pill .pill-rr} **Identifying All-Rounders in Cricket** · *Journal of Sports Analytics* · [Working paper](files/wp/JF_IdentifyingAllRounders_v1.pdf) [(md)](files/wp/JF_IdentifyingAllRounders_v1.md) \| [Supplementary file](files/wp/JF_IdentifyingAllRounders_sup_v1.pdf) [(md)](files/wp/JF_IdentifyingAllRounders_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/allrounders)
+-   [R&R]{.pill .pill-rr} **Do Cricket Captains Maximise Winning? Evidence from 125 Years of the Follow-On Rule** · *Applied Economics Letters* · [Working paper](files/wp/JF_DoCricketCaptains_v1.pdf) [(md)](files/wp/JF_DoCricketCaptains_v1.md) \| [Supplementary file](files/wp/JF_DoCricketCaptains_sup_v1.pdf) [(md)](files/wp/JF_DoCricketCaptains_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/follow-on)
 -   [Submitted]{.pill .pill-submitted} **Hunting in Pairs: Testing for Coworker Effects in Professional Cricket** · [Working paper](files/wp/JF_HuntingInPairs_v2.pdf) [(md)](files/wp/JF_HuntingInPairs_v2.md)
 :::
 
@@ -202,10 +211,10 @@ Cricket, mega-events and destination brands: what sport and travel reveal about 
 How economic history is made and used: applied history, and what the discipline chooses to study.
 
 ::: {.papers}
--   [Accepted]{.pill .pill-accepted} **Path Dependence in Economic History Publications** · *Cliometrica* · [Working paper](files/wp/JF_TestingForPath_v2.pdf) [(md)](files/wp/JF_TestingForPath_v2.md)
--   [Accepted]{.pill .pill-accepted} **Large Language Models and Economic History: A Comment on Ferrara (2026)** · *Explorations in Economic History*
--   [R&R]{.pill .pill-rr} **Through the Prism of the Past: Principles for Applied Economic History** [with Chris Colvin]{.with} · *European Review of Economic History* · [Working paper](https://www.quceh.org.uk/working-papers-2026.html)
--   [R&R]{.pill .pill-rr} **The Dismal State of the Dismal Science in South Africa** · *South African Journal of Economics* · [Working paper](files/wp/JF_TheDismalState_v3.pdf) [(md)](files/wp/JF_TheDismalState_v3.md)
+-   [Accepted]{.pill .pill-accepted} **Path Dependence in Economic History Publications** · *Cliometrica* · [Working paper](files/wp/JF_TestingForPath_v2.pdf) [(md)](files/wp/JF_TestingForPath_v2.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/path) · [Published version](https://doi.org/10.1007/s11698-026-00346-w)
+-   [Accepted]{.pill .pill-accepted} **Large Language Models and Economic History: A Comment on Ferrara (2026)** · *Explorations in Economic History* · [Working paper](files/wp/JF_LargeLanguageModels_v1.pdf) [(md)](files/wp/JF_LargeLanguageModels_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/ferrara_comment) · [Published version](https://doi.org/10.1016/j.eeh.2026.101795)
+-   [Accepted]{.pill .pill-accepted} **The Dismal State of the Dismal Science in South Africa** · *South African Journal of Economics* · [Working paper](files/wp/JF_TheDismalState_v4.pdf) [(md)](files/wp/JF_TheDismalState_v4.md) \| [Supplementary file](files/wp/JF_TheDismalState_sup_v4.pdf) [(md)](files/wp/JF_TheDismalState_sup_v4.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/dismal-science-south-africa)
+-   [R&R]{.pill .pill-rr} **Through the Prism of the Past: Principles for Applied Economic History** [with Chris Colvin]{.with} · *European Review of Economic History* · [Working paper](files/wp/CC_JF_ThroughThePrism_v1.pdf) [(md)](files/wp/CC_JF_ThroughThePrism_v1.md)
 :::
 
 <details class="pubs">
@@ -229,10 +238,12 @@ How economic history is made and used: applied history, and what the discipline 
 How research gets produced, certified and rewarded, and what AI is doing to all three.
 
 ::: {.papers}
--   [R&R]{.pill .pill-rr} **When Everyone Writes Well: The Economics of Writing with AI** · *Kyklos* · [Working paper](files/wp/JF_WhenEveryoneWrites_v1.pdf) [(md)](files/wp/JF_WhenEveryoneWrites_v1.md) \| [Supplementary file](files/wp/JF_WhenEveryoneWrites_sup_v1.pdf) [(md)](files/wp/JF_WhenEveryoneWrites_sup_v1.md)
+-   [Accepted]{.pill .pill-accepted} **When Everyone Writes Well: The Economics of Writing with AI** · *Kyklos* · [Working paper](files/wp/JF_WhenEveryoneWrites_v1.pdf) [(md)](files/wp/JF_WhenEveryoneWrites_v1.md) \| [Supplementary file](files/wp/JF_WhenEveryoneWrites_sup_v1.pdf) [(md)](files/wp/JF_WhenEveryoneWrites_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/writing)
 -   [Submitted]{.pill .pill-submitted} **The Value of Peer Review and the Reward to Reputation** · [Working paper](files/wp/JF_ValueOfPeer_v7.pdf) [(md)](files/wp/JF_ValueOfPeer_v7.md)
 -   [Submitted]{.pill .pill-submitted} **The Price of Submission** · [Working paper](files/wp/JF_ThePriceOf_v1.pdf) [(md)](files/wp/JF_ThePriceOf_v1.md)
--   [Submitted]{.pill .pill-submitted} **AI and Entry-Level Knowledge Work: Evidence from Research Assistants** · [Working paper](files/wp/JF_AIAndEntry_v1.pdf) [(md)](files/wp/JF_AIAndEntry_v1.md)
+-   [Submitted]{.pill .pill-submitted} **Research as Play: Artificial Intelligence, Leisure, and the Scientific Career** · [Working paper](files/wp/JF_ResearchAsPlay_v1.pdf) [(md)](files/wp/JF_ResearchAsPlay_v1.md) \| [Supplementary file](files/wp/JF_ResearchAsPlay_sup_v1.pdf) [(md)](files/wp/JF_ResearchAsPlay_sup_v1.md)
+-   [Submitted]{.pill .pill-submitted} **Economics for Policymakers: How AI Can Strengthen Policymaking in South Africa** [with Zsuzsa Welker]{.with} · [Working paper](files/wp/JF_ZW_EconomicsForPolicymakers_v1.pdf) [(md)](files/wp/JF_ZW_EconomicsForPolicymakers_v1.md) \| [Supplementary file](files/wp/JF_ZW_EconomicsForPolicymakers_sup_v1.pdf) [(md)](files/wp/JF_ZW_EconomicsForPolicymakers_sup_v1.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/econpolicymakers)
+-   [Draft]{.pill .pill-draft} **AI and Entry-Level Knowledge Work: Evidence from Research Assistants** · [Working paper](files/wp/JF_AIAndEntry_v3.pdf) [(md)](files/wp/JF_AIAndEntry_v3.md)
 :::
 :::
 
@@ -246,7 +257,8 @@ How research gets produced, certified and rewarded, and what AI is doing to all 
 Trade routes, transport costs and the long shadow of migration on how people connect.
 
 ::: {.papers}
--   [R&R]{.pill .pill-rr} **Uprooted: Migration, Coercion, and the Roots of Social Connectedness** · *Economic Inquiry* · [Working paper](files/wp/JF_UprootedMigrationCoercion_v1.pdf) [(md)](files/wp/JF_UprootedMigrationCoercion_v1.md) \| [Supplementary file](files/wp/JF_UprootedMigrationCoercion_sup_v1.pdf) [(md)](files/wp/JF_UprootedMigrationCoercion_sup_v1.md)
+-   [R&R]{.pill .pill-rr} **Uprooted: Migration, Coercion, and the Roots of Social Connectedness** · *Economic Inquiry* · [Working paper](files/wp/JF_UprootedMigrationCoercion_v2.pdf) [(md)](files/wp/JF_UprootedMigrationCoercion_v2.md) \| [Supplementary file](files/wp/JF_UprootedMigrationCoercion_sup_v2.pdf) [(md)](files/wp/JF_UprootedMigrationCoercion_sup_v2.md) · [Replication package](https://github.com/johanfourieza/research/tree/main/2026/uprooted)
+-   [Submitted]{.pill .pill-submitted} **Bulky: Commodity Booms and Shared Transport Capacity** · [Working paper](files/wp/JF_BulkyCommodityBooms_v1.pdf) [(md)](files/wp/JF_BulkyCommodityBooms_v1.md)
 :::
 
 <details class="pubs">
