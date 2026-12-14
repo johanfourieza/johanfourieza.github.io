@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T22:59:31+00:00",
+  "updated": "2026-12-14T14:24:05+00:00",
   "posts": [
+    {
+      "title": "The short walk",
+      "link": "https://www.ourlongwalk.com/p/the-short-walk",
+      "description": "The most important economics paper of the year puts a date on a future that most of us would have thought of as science fiction",
+      "date": "2026-12-14",
+      "image": "https://substackcdn.com/image/fetch/$s_!g71D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47b4d60c-76d0-4c9b-abfd-d40ee2ad6bfb_1456x816.png"
+    },
     {
       "title": "Mbalulanomics",
       "link": "https://www.ourlongwalk.com/p/mbululanomics",
@@ -35,13 +42,6 @@
       "description": "Or why you need a braai room",
       "date": "2026-11-26",
       "image": "https://substackcdn.com/image/fetch/$s_!atjE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83a88b1b-d22e-439f-bec8-8d4645915847_1456x816.png"
-    },
-    {
-      "title": "The tractor went to school",
-      "link": "https://www.ourlongwalk.com/p/the-tractor-went-to-school",
-      "description": "How farm machines raised the return to schooling, from twentieth-century America to South Africa today",
-      "date": "2026-11-23",
-      "image": "https://substackcdn.com/image/fetch/$s_!tMnS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25901222-7486-475f-a942-4ea184dc2af0_1456x816.png"
     }
   ]
 }
