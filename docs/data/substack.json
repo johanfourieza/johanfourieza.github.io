@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14T14:24:05+00:00",
+  "updated": "2026-12-17T13:21:10+00:00",
   "posts": [
+    {
+      "title": "Make them bat again",
+      "link": "https://www.ourlongwalk.com/p/make-them-bat-again",
+      "description": "Test captains enforce the follow-on far less often than they used to, even though it almost never costs them the match. Have we become afraid to win?",
+      "date": "2026-12-17",
+      "image": "https://substackcdn.com/image/fetch/$s_!VygV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7162458b-349b-4878-a1b8-8ef33a26f840_1456x816.png"
+    },
     {
       "title": "The short walk",
       "link": "https://www.ourlongwalk.com/p/the-short-walk",
@@ -35,13 +42,6 @@
       "description": "Why Our Long Walk is joining Giving Tuesday tomorrow",
       "date": "2026-11-30",
       "image": "https://substackcdn.com/image/fetch/$s_!caJH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc90cfaf-88dc-41cb-a98a-ec0d500c4bad_1456x816.png"
-    },
-    {
-      "title": "How to find a wife",
-      "link": "https://www.ourlongwalk.com/p/how-to-find-a-wife",
-      "description": "Or why you need a braai room",
-      "date": "2026-11-26",
-      "image": "https://substackcdn.com/image/fetch/$s_!atjE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83a88b1b-d22e-439f-bec8-8d4645915847_1456x816.png"
     }
   ]
 }
