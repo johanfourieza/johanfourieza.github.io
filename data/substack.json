@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T13:21:10+00:00",
+  "updated": "2026-12-21T15:41:02+00:00",
   "posts": [
+    {
+      "title": "The scorpion and the mouse",
+      "link": "https://www.ourlongwalk.com/p/the-scorpion-and-the-mouse-fec",
+      "description": "Will AI make us more creative?",
+      "date": "2026-12-21",
+      "image": "https://substackcdn.com/image/fetch/$s_!tIar!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb24ae781-09f8-4a9a-a779-fb8dc7d2168b_1456x816.png"
+    },
     {
       "title": "Make them bat again",
       "link": "https://www.ourlongwalk.com/p/make-them-bat-again",
@@ -35,13 +42,6 @@
       "description": "As South Africa rewrites its space law in a fast-growing industry, the economics of space shows what the new rules must get right",
       "date": "2026-12-03",
       "image": "https://substackcdn.com/image/fetch/$s_!jVCS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3b757d2-c525-4864-b9fb-23b5f71e3dff_1456x816.png"
-    },
-    {
-      "title": "Informed giving",
-      "link": "https://www.ourlongwalk.com/p/how-to-give-better",
-      "description": "Why Our Long Walk is joining Giving Tuesday tomorrow",
-      "date": "2026-11-30",
-      "image": "https://substackcdn.com/image/fetch/$s_!caJH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc90cfaf-88dc-41cb-a98a-ec0d500c4bad_1456x816.png"
     }
   ]
 }
