@@ -763,7 +763,7 @@ Zou, Hui, Trevor Hastie, and Robert Tibshirani. 2006. “Sparse Principal Compon
 
 [^1]: LEAP, Department of Economics, Stellenbosch University. Email: <johanf@sun.ac.za>.
 
-[^2]: MuViSU, Department of Statistics and Actuarial Science, Stellenbosch University. Email: <slubbe@sun.ac.za>.
+[^2]: MuViSU, Department of Statistics and Actuarial Science, Stellenbosch University; National Institute for Theoretical and Computational Sciences (NITheCS). Email: <slubbe@sun.ac.za>.
 
 [^3]: MuViSU, Department of Statistics and Actuarial Science, Stellenbosch University. Email: <nienkemperj@sun.ac.za>.
 
