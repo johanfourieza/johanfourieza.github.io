@@ -715,7 +715,7 @@ Fraley, Chris, and Adrian E. Raftery. 2002. “Model-Based Clustering, Discrimin
 
 Gabriel, K. Ruben. 1971. “The Biplot Graphic Display of Matrices with Application to Principal Component Analysis.” *Biometrika* 58 (3): 453–67.
 
-Ganey, Raeesa, and Johané Nienkemper-Swanepoel. 2026. *Animated Principal Component Analysis Biplots for Ordered Multivariate Data with the R Package moveEZ*. <https://doi.org/10.48550/arXiv.2605.22284>.
+Ganey, Raeesa, and Johané Nienkemper-Swanepoel. 2026. *moveEZ: An R Package for Animated Biplots*. <https://doi.org/10.48550/arXiv.2605.22284>.
 
 Gower, John C., and David J. Hand. 1996. *Biplots*. Chapman; Hall.
 
