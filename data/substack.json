@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T15:41:02+00:00",
+  "updated": "2026-12-24T06:18:34+00:00",
   "posts": [
+    {
+      "title": "The twelve charts of Christmas",
+      "link": "https://www.ourlongwalk.com/p/the-twelve-charts-of-christmas",
+      "description": "What ship registers, wage books, old menus and border posts reveal about how we have worked, traded and celebrated in December.",
+      "date": "2026-12-24",
+      "image": "https://substackcdn.com/image/fetch/$s_!FAee!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b607419-595e-4df5-a9ba-ccdbeb97e58f_1456x816.png"
+    },
     {
       "title": "The scorpion and the mouse",
       "link": "https://www.ourlongwalk.com/p/the-scorpion-and-the-mouse-fec",
@@ -35,13 +42,6 @@
       "description": "My new paper measures how seldom economists based in South Africa publish in the discipline's top journals – and why I am in São Paulo today to learn how Brazil does it",
       "date": "2026-12-07",
       "image": "https://substackcdn.com/image/fetch/$s_!d2Yn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9060558-b109-4695-9dbf-e1c2b2e7c1f5_1456x816.png"
-    },
-    {
-      "title": "Room in space",
-      "link": "https://www.ourlongwalk.com/p/room-in-space",
-      "description": "As South Africa rewrites its space law in a fast-growing industry, the economics of space shows what the new rules must get right",
-      "date": "2026-12-03",
-      "image": "https://substackcdn.com/image/fetch/$s_!jVCS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3b757d2-c525-4864-b9fb-23b5f71e3dff_1456x816.png"
     }
   ]
 }
