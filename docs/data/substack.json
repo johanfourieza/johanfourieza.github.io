@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T06:51:47+00:00",
+  "updated": "2026-12-31T06:41:32+00:00",
   "posts": [
+    {
+      "title": "Three, nine, twenty-four",
+      "link": "https://www.ourlongwalk.com/p/three-nine-twenty-four",
+      "description": "Our Long Walk in 2026",
+      "date": "2026-12-31",
+      "image": "https://substackcdn.com/image/fetch/$s_!KGhG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F822f0662-b4d7-4492-81da-77d61067cc6c_1456x816.png"
+    },
     {
       "title": "Alloyed",
       "link": "https://www.ourlongwalk.com/p/alloyed",
@@ -35,13 +42,6 @@
       "description": "The most important economics paper of the year puts a date on a future that most of us would have thought of as science fiction",
       "date": "2026-12-14",
       "image": "https://substackcdn.com/image/fetch/$s_!g71D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47b4d60c-76d0-4c9b-abfd-d40ee2ad6bfb_1456x816.png"
-    },
-    {
-      "title": "Mbalulanomics",
-      "link": "https://www.ourlongwalk.com/p/mbululanomics",
-      "description": "I don’t often write about politics – skoenmaker, hou jou by jou lees – but when it is likely to influence our economic prospects, it is worth venturing into the morass",
-      "date": "2026-12-10",
-      "image": "https://substackcdn.com/image/fetch/$s_!tNSD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9196a9ed-7d6d-4e55-93d3-94e24f53b805_1456x816.png"
     }
   ]
 }
